@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/home_padding">
+
+        <TextView
+            android:id="@+id/textHomeHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/home_header"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/home_header_text_size"
+            android:textStyle="bold"
+            tools:text="Добро пожаловать в Набережные Челны!" />
+
+        <TextView
+            android:id="@+id/textHomeSubheader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_subheader_margin_top"
+            android:text="@string/welcome_message"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/home_subheader_text_size"
+            tools:text="Выберите категорию, чтобы найти лучшие места города." />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardCoffee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_card_margin_top"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/card_background"
+            app:cardCornerRadius="@dimen/home_card_corner_radius"
+            app:cardElevation="@dimen/home_card_elevation"
+            app:rippleColor="@color/ripple">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/home_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconCoffee"
+                    android:layout_width="@dimen/home_card_icon_size"
+                    android:layout_height="@dimen/home_card_icon_size"
+                    android:contentDescription="@string/coffee1_desc"
+                    android:src="@drawable/ic_coffee_1"
+                    app:tint="@color/primary" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/home_card_text_margin_start"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_coffee_subtitle"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/home_card_title_text_size"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/home_card_subtitle_margin_top"
+                        android:text="@string/home_coffee_subtitle"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/home_card_subtitle_text_size" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardRestaurants"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_card_margin_top"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/card_background"
+            app:cardCornerRadius="@dimen/home_card_corner_radius"
+            app:cardElevation="@dimen/home_card_elevation"
+            app:rippleColor="@color/ripple">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/home_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconRestaurants"
+                    android:layout_width="@dimen/home_card_icon_size"
+                    android:layout_height="@dimen/home_card_icon_size"
+                    android:contentDescription="@string/rest1_desc"
+                    android:src="@drawable/ic_restaurant_1"
+                    app:tint="@color/primary" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/home_card_text_margin_start"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_restaurants_subtitle"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/home_card_title_text_size"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/home_card_subtitle_margin_top"
+                        android:text="@string/home_restaurants_subtitle"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/home_card_subtitle_text_size" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardParks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_card_margin_top"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/card_background"
+            app:cardCornerRadius="@dimen/home_card_corner_radius"
+            app:cardElevation="@dimen/home_card_elevation"
+            app:rippleColor="@color/ripple">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/home_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconParks"
+                    android:layout_width="@dimen/home_card_icon_size"
+                    android:layout_height="@dimen/home_card_icon_size"
+                    android:contentDescription="@string/park1_desc"
+                    android:src="@drawable/ic_park_1"
+                    app:tint="@color/primary" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/home_card_text_margin_start"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_parks_subtitle"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/home_card_title_text_size"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/home_card_subtitle_margin_top"
+                        android:text="@string/home_parks_subtitle"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/home_card_subtitle_text_size" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardKids"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/home_card_margin_top"
+            android:layout_marginBottom="@dimen/home_bottom_margin"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/card_background"
+            app:cardCornerRadius="@dimen/home_card_corner_radius"
+            app:cardElevation="@dimen/home_card_elevation"
+            app:rippleColor="@color/ripple">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/home_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconKids"
+                    android:layout_width="@dimen/home_card_icon_size"
+                    android:layout_height="@dimen/home_card_icon_size"
+                    android:contentDescription="@string/kids1_desc"
+                    android:src="@drawable/ic_kids_1"
+                    app:tint="@color/primary" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/home_card_text_margin_start"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_kids_subtitle"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/home_card_title_text_size"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/home_card_subtitle_margin_top"
+                        android:text="@string/home_kids_subtitle"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/home_card_subtitle_text_size" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

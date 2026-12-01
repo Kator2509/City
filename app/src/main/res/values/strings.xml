@@ -1,3 +1,75 @@
 <resources>
-    <string name="app_name">City</string>
+    <string name="home_header">Добро пожаловать в Набережные Челны!</string>
+    <string name="welcome_message">Выберите категорию, чтобы найти лучшие места города.</string>
+    <string name="home_coffee_subtitle">Лучшие кофейни города</string>
+    <string name="home_restaurants_subtitle">Рестораны на любой вкус</string>
+    <string name="home_parks_subtitle">Парки и зоны отдыха</string>
+    <string name="home_kids_subtitle">Места для детей</string>
+    <string name="about">О приложении</string>
+    <string name="settings">Настройки</string>
+    <string name="detail">Подробнее</string>
+    <string name="about_text">Приложение «Набережные Челны» рекомендует лучшие места.</string>
+
+    <string name="coffee1_title">Кофейня "Бинхартс"</string>
+    <string name="coffee1_desc">Сеть кофеен с доступными ценами.</string>
+
+    <string name="coffee2_title">Кофейня "Lilu"</string>
+    <string name="coffee2_desc">Уютная кофейня с высоким рейтингом (4.6) и средним чеком от 500.</string>
+
+    <string name="coffee3_title">Кофейня "Barista home"</string>
+    <string name="coffee3_desc">Место, где можно попробовать зерновой кофе и взять напиток с собой.</string>
+
+    <string name="coffee4_title">Кофейня (пр. Мира, 52/16)</string>
+    <string name="coffee4_desc">Точка с кофе с собой, сэндвичами и десертами, средний чек около 350.</string>
+
+    <string name="coffee5_title">Кофейня (ул. Каюмова, 6)</string>
+    <string name="coffee5_desc">Филиал сети с удобным расположением в ЖК «Озеро»</string>
+
+
+    <string name="rest1_title">Бульвар де Жа Вю</string>
+    <string name="rest1_desc">Ресторан с впечатляющими десертами (особенно хвалят «Павлову») и красивой подачей.</string>
+
+    <string name="rest2_title">Круглый стол</string>
+    <string name="rest2_desc">Элегантный ресторан с изысканным интерьером и внимательным персоналом.</string>
+
+    <string name="rest3_title">Veranda</string>
+    <string name="rest3_desc">Грузинская кухня на набережной реки Мелекес, известна свежей хачапури.</string>
+
+    <string name="rest4_title">Каймак</string>
+    <string name="rest4_desc">Заведение татарской кухни с традиционной атмосферой и грилем.</string>
+
+    <string name="rest5_title">Фергана</string>
+    <string name="rest5_desc">Ресторан с высоким рейтингом (4.8) и средним чеком от 1500.</string>
+
+
+    <string name="park1_title">Парк Победы</string>
+    <string name="park1_desc">Главный парк города с колесом обозрения (58 м), каруселями и верёвочным парком.</string>
+
+    <string name="park2_title">Парк "Комсомольский"</string>
+    <string name="park2_desc">Старейший лесопарк с 26 аттракционами, детскими площадками и сценой для концертов.</string>
+
+    <string name="park3_title">Парк "Гренада"</string>
+    <string name="park3_desc">Современный парк с экстрим-площадкой, стадионом и бассейном, популярен у любителей скейтбордов.</string>
+
+    <string name="park4_title">Парк "Прибрежный"</string>
+    <string name="park4_desc">Самый большой парк (300+ га) вдоль Камы: яхт-клуб, зиплайн, верёвочный парк, ипподром.</string>
+
+    <string name="park5_title">Набережная Тукая</string>
+    <string name="park5_desc">Благоустроенное пространство с арт-объектами и местами для прогулок.</string>
+
+
+    <string name="kids1_title">Батутный центр "Внебопарк"</string>
+    <string name="kids1_desc">Крупный батут-парк с секциями по акробатике, кафе и зоной отдыха.</string>
+
+    <string name="kids2_title">Челнинский дельфинарий</string>
+    <string name="kids2_desc">Шоу с дельфинами и морскими котиками, возможность поплавать с дельфинами.</string>
+
+    <string name="kids3_title">DoaFlip</string>
+    <string name="kids3_desc">Батутный комплекс и верёвочный парк с бластер-ареной и сухим бассейном.</string>
+
+    <string name="kids4_title">Театр кукол</string>
+    <string name="kids4_desc">Спектакли для малышей и школьников по сказкам, утренние и дневные представления.</string>
+
+    <string name="kids5_title">Молодёжный театр "Ключ"</string>
+    <string name="kids5_desc">Детские и семейные постановки, есть школы актёрского мастерства.</string>
 </resources>

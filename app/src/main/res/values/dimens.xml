@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="home_padding">16dp</dimen>
+    <dimen name="home_header_text_size">22sp</dimen>
+    <dimen name="home_subheader_margin_top">4dp</dimen>
+    <dimen name="home_subheader_text_size">14sp</dimen>
+    <dimen name="home_card_margin_top">16dp</dimen>
+    <dimen name="home_card_corner_radius">16dp</dimen>
+    <dimen name="home_card_elevation">4dp</dimen>
+    <dimen name="home_card_padding">16dp</dimen>
+    <dimen name="home_card_icon_size">48dp</dimen>
+    <dimen name="home_card_text_margin_start">16dp</dimen>
+    <dimen name="home_card_title_text_size">18sp</dimen>
+    <dimen name="home_card_subtitle_margin_top">2dp</dimen>
+    <dimen name="home_card_subtitle_text_size">13sp</dimen>
+    <dimen name="home_bottom_margin">16dp</dimen>
+</resources>
