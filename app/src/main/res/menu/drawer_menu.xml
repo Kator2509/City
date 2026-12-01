@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@id/homeFragment" android:title="@string/home_header" android:icon="@drawable/ic_home" />
+        <item android:id="@id/coffeeFragment" android:title="@string/home_coffee_subtitle" android:icon="@drawable/ic_coffee_1" />
+        <item android:id="@id/restaurantsFragment" android:title="@string/home_restaurants_subtitle" android:icon="@drawable/ic_restaurant" />
+        <item android:id="@id/parksFragment" android:title="@string/home_parks_subtitle" android:icon="@drawable/ic_park" />
+        <item android:id="@id/kidsFragment" android:title="@string/home_kids_subtitle" android:icon="@drawable/ic_kids" />
+        <item android:id="@id/aboutFragment" android:title="@string/about" android:icon="@drawable/ic_info" />
+    </group>
+</menu>

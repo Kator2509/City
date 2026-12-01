@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/home_header" />
+
+    <item
+        android:id="@+id/coffeeFragment"
+        android:icon="@drawable/ic_coffee"
+        android:title="@string/home_coffee_subtitle" />
+
+    <item
+        android:id="@+id/restaurantsFragment"
+        android:icon="@drawable/ic_restaurant"
+        android:title="@string/home_restaurants_subtitle" />
+
+    <item
+        android:id="@+id/parksFragment"
+        android:icon="@drawable/ic_park"
+        android:title="@string/home_parks_subtitle" />
+
+    <item
+        android:id="@+id/kidsFragment"
+        android:icon="@drawable/ic_kids"
+        android:title="@string/home_kids_subtitle" />
+
+</menu>
